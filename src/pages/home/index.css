@@ -1,0 +1,144 @@
+.carousel-control-prev-icons {
+    background-image: url('../../assets/left.png');
+    background-size: contain;
+    width: 32px;
+    height: 32px;
+
+}
+
+.aty {
+    background-image: url('../../assets/right.png');
+    background-size: contain;
+    width: 32px;
+    height: 32px;
+
+}
+
+body {
+    background: #302C42 !important;
+}
+
+.btnBG {
+    background: linear-gradient(to right, #8176AF, #C0B7E8);
+    color: #343045 !important;
+}
+
+.spanBlock1 {
+    background: linear-gradient(to right, #C0B7E8, #8176AF);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.spanBlock1-1 {
+    background: linear-gradient(to right, #C0B7E8, #8176AF);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-size: 40px !important;
+}
+
+.spanBlock2 {
+    background: linear-gradient(to right, #8176AF, #C0B7E8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.spanBlock2-2 {
+    background: linear-gradient(to right, #C0B7E8, #8176AF);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-size: 40px !important;
+}
+
+.bgSection {
+    background: radial-gradient(circle, #3A3456F2 10%, #211E2E 100%);
+    border-radius: 100px 100px 100px 100px;
+}
+
+.opa {
+    border-radius: 25% 25% 25% 50%;
+    box-shadow: 0 0 0 15px #2A2639;
+}
+
+.opa2 {
+    border-radius: 25% 25% 25% 70%;
+    box-shadow: 0 0 0 15px #2A2639;
+    width: 318px;
+}
+
+.aa {
+    font-size: 46px !important;
+}
+
+.aa2 {
+    font-size: 30px;
+}
+
+.sectionTitle {
+    font-size: 24px !important;
+}
+
+.sectionText {
+    font-size: 14px !important;
+}
+
+.bb {
+    font-size: 16px !important;
+}
+
+.orqaStalba,
+.orqaStalba2,
+.orqaStalba3,
+.orqaStalba4,
+.orqaStalba2Mobile,
+.orqaStalba3Mobile,
+.orqaStalba4Mobile {
+    z-index: -1;
+}
+
+.orqaStalba {
+    top: 33%;
+}
+
+.orqaStalba2 {
+    top: 0%;
+    right: 9%;
+}
+
+.orqaStalba3 {
+    top: 50%;
+    right: 0%;
+}
+
+.orqaStalba4 {
+    top: 20%;
+    right: 0;
+}
+
+.orqaStalba2Mobile {
+    top: -15%;
+    right: 5%;
+}
+
+@media (max-width: 1200px) {
+    .aa {
+        font-size: 42px !important;
+    }
+
+    .sectionTitle {
+        font-size: 19px !important;
+    }
+
+    .sectionText {
+        font-size: 9px !important;
+    }
+}
+
+@media (min-width: 576px) {
+    .opa2 {
+        width: 500px;
+    }
+}

@@ -1,0 +1,87 @@
+body {
+    background-color: #302C42 !important;
+}
+
+.vectorSH {
+    top: 13%;
+    z-index: -1;
+    left: 9%;
+}
+
+.vectormin {
+    top: 28%;
+    z-index: -1;
+    left: 10%;
+}
+
+.button-type {
+    background: linear-gradient(90deg, #CCCCCC 0%, #C0B7E8 100%);
+}
+
+.button-1-type {
+    background: linear-gradient(90deg, #8176AF 0%, #C0B7E8 100%);
+}
+
+.img-div-bg-img {
+    top: 50%;
+    z-index: -1;
+    left: 50%;
+}
+
+.img-div-bg-img-1 {
+    top: 50%;
+    z-index: -1;
+}
+
+.img-div {
+    background: radial-gradient(50% 50% at 50% 50%, #433D60 0%, #211E2E 100%);
+}
+
+.img-div-img {
+    margin-top: -250px;
+    margin-left: 15px;
+}
+
+.img-div-img-title {
+    margin-left: 33px !important;
+}
+
+.img-div-btn {
+    background: linear-gradient(90deg, #8176AF 0%, #C0B7E8 100%);
+}
+
+.imgs-img-div {
+    background: #0E0E0E52;
+    width: 219px;
+    height: 219px;
+    /* margin-left: 30%; */
+}
+
+/* .img-div-img-1 {
+    width: 190px;
+    height: 190px;
+} */
+
+
+.imgSctn {
+    border-radius: 50% 50% 50% 50%;
+    box-shadow: 0 0 0 15px #2D293E;
+}
+
+.hhhh {
+    background: radial-gradient(50% 50% at 50% 50%, #433D60 0%, #211E2E 100%);
+    border-radius: 50px;
+}
+
+.corusel-div {
+    background: radial-gradient(50% 50% at 50% 50%, #433D60 0%, #211E2E 100%);
+}
+
+.corusel-btn {
+    background: linear-gradient(90deg, #8176AF 0%, #C0B7E8 100%);
+    color: #343045;
+}
+
+.cd {
+    width: 80%;
+}

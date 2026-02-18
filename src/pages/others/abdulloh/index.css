@@ -1,0 +1,131 @@
+.vrwomen-img{
+    position: absolute;
+    z-index: -1;
+}
+.vrwomen-title{
+    text-align: center;
+    
+    font-family: 'Montserrat7';
+    font-size: 36px;
+    color: #fff;
+}
+.vrwomen-subtitle{
+    text-align: center;
+    font-family: 'Montserrat3';
+    font-size: 36px;
+    color: #fff;
+}
+.main-title-section-3{
+    padding-top: 108px;
+}
+.shadov{
+    position: absolute;
+    z-index: -1;
+}
+.crcle{
+    position: absolute;
+    z-index: -1;
+}
+.arrov{
+    position: absolute;
+    z-index: -1;
+}
+.vrwomen-btn{
+    margin-top: 100px;
+}
+.unreal{
+    width: 174px;
+    height: 174px;
+    margin-top: 60px;
+}
+.section-3br{
+    margin-top: 100px; 
+    margin-bottom: 100px;
+}
+   
+.section-4-title{
+    font-family: 'Montserrat7';
+    font-size: 36px;
+    color: #fff;
+    text-align: center;
+}
+.section-4-subtitle{
+    font-family: 'Montserrat3';
+    font-size: 36px;
+    color: #fff;
+    text-align: center;
+}
+.arrov-img{
+    margin-top: 17px;
+}
+.right-text1{
+    font-family: 'Montserrat3';
+    font-size: 16px;
+    color: #fff;
+}
+.vector{
+    position: absolute;
+    z-index: -1;
+    
+}
+.numbershadov{
+    position: absolute;
+    z-index: -1;
+}
+.numbercrcle{
+    position: absolute;
+    z-index: -1;
+}
+.number{
+    position: absolute;
+    z-index: -1;
+}
+.crcle-number{
+    padding-top: 100px;
+}
+.section-4-tuturial{
+    margin-top: 119px;
+}
+.smalarrovtext{
+    font-family: 'Montserrat7';
+    font-size: 24px;
+    color: #fff;
+}
+.smallarrov1{
+    margin-top: -35px;
+    width: 100px;
+}
+
+.one-text{
+    margin-top: 120px;
+    margin-left: 20px;
+}
+body{
+    background-color: #302C42;
+}
+.vrwomen-img-laptop{
+    width: 950px;
+}
+.vrwomen-img-planshet{
+    width: 750px;
+    
+}
+.vrwomen-img-planshet-title{
+    padding-top: 70px;
+}
+.vrwomen-img-tlefon{
+    width: 500px;
+}
+
+.vrwomen-img-tlefon-title{
+    padding-top: 50px;
+}
+.smalarrovtext{
+    font-size: 32px;
+}
+.laptop-btn{
+    margin-top: 70px;
+}
+.laptop-title{
+    padding-top: 80px;
+}
